@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dōgu Estudio — Marketing</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@100..900&amp;family=Capriola&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#2A3132}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+.dg{font-family:'Advent Pro',system-ui,sans-serif;font-size:clamp(1.05rem,.98rem + .35vw,1.3rem);line-height:1.45;color:#EEF1F2;position:relative;overflow-x:clip;isolation:isolate;-webkit-font-smoothing:antialiased}
+.dg *,.dg *::before,.dg *::after{box-sizing:border-box}.dg p,.dg figure{margin:0}.dg h1,.dg h2,.dg h3{margin:0;font-weight:400}
+.cap{font-family:Capriola,sans-serif;font-weight:400;letter-spacing:-.045em;line-height:.9;text-transform:uppercase}
+.ol{color:transparent;-webkit-text-stroke:var(--sw,1.5px) var(--sc,#EEF1F2)}
+.lbl{text-transform:uppercase;letter-spacing:.26em;font-size:.8rem;font-weight:600;line-height:1.4}
+.wrap{width:100%;max-width:96rem;margin-inline:auto;padding-inline:clamp(1.25rem,5vw,6rem)}
+.ch{display:inline-block}[data-kin],h1.cap{line-height:1.08}.nw{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.full{min-height:min(100svh,58rem)}
+.pin{position:relative;height:min(165svh,96rem)}.stick{position:sticky;top:0;height:min(100svh,58rem);overflow:hidden;display:grid;place-items:center}
+.layer{position:absolute;inset:0;display:grid;place-items:center;padding-inline:1rem}
+.hpin{height:auto}.hpin .stick{position:relative;height:auto;padding-block:4.5rem;place-items:center stretch;align-content:center;gap:2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.65rem 1.4rem;border-radius:999px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem;line-height:1.1;transition:font-weight .35s,letter-spacing .35s;border:0;font-family:inherit;cursor:pointer}.btn:hover{font-weight:800;letter-spacing:.2em}
+.g{display:grid;gap:clamp(1rem,2.4vw,2rem);grid-template-columns:minmax(0,1fr)}.g2m{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hrow{display:flex;gap:clamp(1rem,2.5vw,2rem);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 clamp(1.25rem,5vw,6rem) 1rem;margin:0;list-style:none;scrollbar-width:thin;scrollbar-color:rgba(128,128,128,.45) transparent}.hrow>*{flex:0 0 auto;scroll-snap-align:start}
+.sk{display:flex;width:max-content;white-space:nowrap;margin-left:-30vw;gap:.45em}
+.tick{display:flex;width:max-content;animation:tk 40s linear infinite}@keyframes tk{to{transform:translateX(-50%)}}
+.bar{transform-origin:50% 100%}.mag{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.stretch::after{content:'';position:absolute;inset:0;border-radius:inherit}
+.tl{display:block;white-space:pre}[data-in] .tl{animation:ty .55s steps(26) both;animation-delay:calc(var(--i)*.42s)}@keyframes ty{from{clip-path:inset(0 100% 0 0)}}
+.caret{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.dw{stroke-dasharray:1;animation:dw 2.8s cubic-bezier(.6,0,.2,1) both}@keyframes dw{from{stroke-dashoffset:1}}
+.sline{transform-origin:top;animation:sl 2.2s ease-in-out infinite}@keyframes sl{0%{transform:scaleY(0)}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+.curtain{position:fixed;inset:0;z-index:97;pointer-events:none;display:grid;place-items:center;transform:translateY(-101%);animation:cu 1.1s cubic-bezier(.75,0,.2,1) both}@keyframes cu{from{transform:translateY(0)}}
+.cover{position:fixed;inset:0;z-index:97;pointer-events:none;transform:translateY(101%);transition:transform .5s cubic-bezier(.75,0,.2,1)}.cover[data-on]{transform:none}
+.dot{position:fixed;left:0;top:0;z-index:98;pointer-events:none;display:none}.dot i{position:absolute;width:12px;height:12px;margin:-6px;border-radius:50%;background:#EEF1F2;mix-blend-mode:difference;transition:transform .35s cubic-bezier(.2,.8,.2,1)}.dot b{position:absolute;transform:translate(-50%,-50%);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#EEF1F2;mix-blend-mode:difference;opacity:0;transition:opacity .2s}.dot[data-active] i{transform:scale(5.5)}.dot[data-active] b{opacity:1}
+@media (hover:hover) and (pointer:fine){[data-live] .dot{display:block}[data-live],[data-live] *{cursor:none!important}}
+[data-live] [data-bg]{background-color:transparent!important}.bgl{position:fixed;inset:0;z-index:-1;transition:background-color .8s ease}
+.nav{position:fixed;z-index:90;top:max(.75rem,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(calc(100% - 1.5rem),70rem);display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.35rem .35rem .35rem 1.1rem;border-radius:999px;background:rgba(42,49,50,.8);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(238,241,242,.16);color:#EEF1F2}
+.nav-l{display:none;gap:.1rem}.nav-l a{white-space:nowrap;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 .8rem;border-radius:999px;font-weight:500;letter-spacing:.06em;transition:font-weight .3s}.nav-l a:hover{font-weight:800}.nav-l i{width:8px;height:8px;border-radius:50%;background:var(--c);transform:scale(0);transition:transform .3s cubic-bezier(.2,.8,.2,1)}.nav-l a:hover i,.nav-l a:focus-visible i,.nav-l a[aria-current] i{transform:scale(1)}
+.burger{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;background:#EEF1F2;color:#2A3132;cursor:pointer}
+.mm{position:fixed;inset:0;z-index:95;display:grid;grid-template-rows:auto repeat(4,minmax(0,1fr))}
+.next .arr{transition:transform .4s cubic-bezier(.2,.8,.2,1)}.next:hover .arr{transform:translateX(.5rem) rotate(-45deg)}
+.mgrid{display:grid}.dg :focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (min-width:640px){.hide-s{display:inline-flex!important}}
+@media (min-width:768px){.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.pin{height:min(220svh,128rem)}.hpin{height:min(260svh,150rem)}.hpin .stick{position:sticky;height:min(100svh,58rem);padding-block:0}.hpin .hrow{overflow:visible;scroll-snap-type:none}}
+@media (min-width:1024px){.nav-l{display:flex}.burger{display:none}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.mgrid{grid-template-columns:1.1fr 1fr}}
+@media (min-height:1600px),(prefers-reduced-motion:reduce){.pin,.hpin{height:auto!important}.stick,.hpin .stick{position:relative!important;height:auto!important;min-height:clamp(16rem,27vw,24rem);padding-block:3rem!important}.hpin .hrow{overflow-x:auto!important}header.pin .stick{min-height:50rem}}
+@media (min-height:1600px){[data-card]{margin-bottom:calc(8.5rem - clamp(19rem,34vw,25rem))!important}[data-card]:last-child{margin-bottom:0!important}}
+@media (prefers-reduced-motion:reduce){.tick,.curtain,.caret,.dw,.sline,[data-in] .tl{animation:none!important}.cover{display:none}}
+
+</style>
+</helmet>
+<div class="dg" ref="{{ rootRef }}" style="background: #336B87; color: #EEF1F2">
+<div class="curtain" aria-hidden="true" style="background: #336B87"><span class="cap" style="text-transform: none; font-size: clamp(2rem,8vw,5rem); color: #EEF1F2">Dōgu</span></div>
+<div class="cover" data-cover="" aria-hidden="true"></div>
+<div class="dot" data-dot="" aria-hidden="true"><i></i><b></b></div>
+<nav class="nav" aria-label="Principal">
+<a href="Main.dc.html" data-go="#EEF1F2" class="cap" style="text-transform: none; letter-spacing: -.03em; font-size: clamp(1.05rem,1rem + .4vw,1.35rem); min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap">Dōgu Estudio</a>
+<div class="nav-l"><a href="Programacion.dc.html" data-go="#2A3132" style="--c: #90AFC5"><i></i>Programación</a><a href="Fotografia.dc.html" data-go="#763626" style="--c: #C97B63"><i></i>Fotografía</a><a href="Marketing.dc.html" data-go="#336B87" aria-current="page" style="--c: #90AFC5"><i></i>Marketing</a><a href="Diseno.dc.html" data-go="#90AFC5" style="--c: #90AFC5"><i></i>Diseño gráfico</a></div>
+<div style="display: flex; align-items: center; gap: .4rem">
+<a href="#contacto" class="btn" style="background: #EEF1F2; color: #2A3132; padding-inline: 1.1rem">Hablemos</a>
+<button class="burger" type="button" aria-label="Abrir menú" aria-expanded="{{ menuStr }}" onClick="{{ toggleMenu }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg></button>
+</div>
+</nav>
+<sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}">
+<div class="mm" role="dialog" aria-modal="true" aria-label="Menú">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: max(.9rem, env(safe-area-inset-top)) 1.25rem .9rem; background: #EEF1F2; color: #2A3132">
+<span class="cap" style="text-transform: none; font-size: 1.2rem; letter-spacing: -.03em">Dōgu Estudio</span>
+<button type="button" onClick="{{ toggleMenu }}" aria-label="Cerrar menú" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: #2A3132; color: #EEF1F2; display: grid; place-items: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<a href="Programacion.dc.html" data-go="#2A3132" class="cap" style="display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; background: #2A3132; color: #EEF1F2; font-size: clamp(2.2rem,9.5vw,4.5rem); text-transform: none; letter-spacing: -.04em; line-height: .95"><span>Programación</span><span class="lbl" style="font-family: Advent Pro, sans-serif">01</span></a><a href="Fotografia.dc.html" data-go="#763626" class="cap" style="display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; background: #763626; color: #EEF1F2; font-size: clamp(2.2rem,9.5vw,4.5rem); text-transform: none; letter-spacing: -.04em; line-height: .95"><span>Fotografía</span><span class="lbl" style="font-family: Advent Pro, sans-serif">02</span></a><a href="Marketing.dc.html" data-go="#336B87" class="cap" style="display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; background: #336B87; color: #EEF1F2; font-size: clamp(2.2rem,9.5vw,4.5rem); text-transform: none; letter-spacing: -.04em; line-height: .95"><span>Marketing</span><span class="lbl" style="font-family: Advent Pro, sans-serif">03</span></a><a href="Diseno.dc.html" data-go="#90AFC5" class="cap" style="display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; background: #90AFC5; color: #2A3132; font-size: clamp(2.2rem,9.5vw,4.5rem); text-transform: none; letter-spacing: -.04em; line-height: .95"><span>Diseño gráfico</span><span class="lbl" style="font-family: Advent Pro, sans-serif">04</span></a>
+</div>
+</sc-if>
+<main>
+<header class="pin" data-pin="split"><div class="stick">
+<h1 class="sr">Marketing</h1>
+<div class="layer" aria-hidden="true"><span data-a="" class="cap nw" style="font-size: clamp(2.4rem,13.2vw,15.0rem); color: #EEF1F2">Marketing</span></div>
+<div class="layer" aria-hidden="true"><span data-b="" class="cap ol nw" style="font-size: clamp(2.4rem,13.2vw,15.0rem); --sc: #90AFC5; --sw: 2px">Marketing</span></div>
+<div class="layer" style="align-content: center; padding-top: calc(clamp(2.4rem,13.2vw,15.0rem) * 1.5)"><span data-c="" class="lbl" style="color: #EEF1F2">que se mide</span></div>
+<div style="position: absolute; left: 0; right: 0; top: clamp(5.5rem,9vw,7rem)"><div class="wrap"><p class="lbl" style="color: #EEF1F2">Área 03 · Marketing</p></div></div>
+<div style="position: absolute; left: 0; right: 0; bottom: clamp(1.5rem,4vw,3rem)"><div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem 2rem">
+<p style="max-width: 34rem; font-size: clamp(1.2rem,1rem + .8vw,1.75rem); line-height: 1.25; font-weight: 400">Estrategia, contenido y pauta con un solo objetivo: que tu marca crezca de forma medible.</p>
+<p class="lbl" aria-hidden="true" style="display: flex; align-items: center; gap: .6rem">Desliza <span class="sline" style="display: inline-block; width: 1.5px; height: 2rem; background: currentColor"></span></p>
+</div></div>
+</div></header>
+<section aria-label="Desde cuándo lo hacemos" class="wrap" style="padding-block: clamp(5rem,12vw,9rem); display: grid; gap: clamp(2.5rem,6vw,4.5rem)">
+<div style="display: grid; gap: 1rem"><p class="lbl" style="color: #EEF1F2">Trayectoria</p><h2 data-kin="spin" class="cap" style="font-size: clamp(2.2rem,7vw,6rem); color: #EEF1F2; "><span class="sr">Desde cuándo lo hacemos</span><span aria-hidden="true"><span class="nw"><span class="ch" data-ry="-0.18" data-rs="0.15">D</span><span class="ch" data-ry="0.15" data-rs="0.07">e</span><span class="ch" data-ry="0.04" data-rs="0.37">s</span><span class="ch" data-ry="-0.44" data-rs="0.51">d</span><span class="ch" data-ry="-0.46" data-rs="0.43">e</span></span> <span class="nw"><span class="ch" data-ry="-0.43" data-rs="0.09">c</span><span class="ch" data-ry="-0.08" data-rs="0.83">u</span><span class="ch" data-ry="-0.38" data-rs="0.22">á</span><span class="ch" data-ry="0.13" data-rs="0.95">n</span><span class="ch" data-ry="0.08" data-rs="0.40">d</span><span class="ch" data-ry="0.48" data-rs="0.05">o</span></span> <span class="nw"><span class="ch" data-ry="0.36" data-rs="0.29">l</span><span class="ch" data-ry="-0.36" data-rs="0.12">o</span></span> <span class="nw"><span class="ch" data-ry="-0.19" data-rs="0.82">h</span><span class="ch" data-ry="-0.32" data-rs="0.58">a</span><span class="ch" data-ry="0.14" data-rs="0.37">c</span><span class="ch" data-ry="0.05" data-rs="0.06">e</span><span class="ch" data-ry="-0.44" data-rs="0.21">m</span><span class="ch" data-ry="0.18" data-rs="0.43">o</span><span class="ch" data-ry="-0.19" data-rs="0.59">s</span></span></span></h2></div>
+<div class="g g2" style="align-items: end">
+<div><p class="lbl" style="color: #EEF1F2">Desde</p><p class="cap" data-count="raw" data-placeholder="" style="font-size: clamp(5.5rem,24vw,19rem); letter-spacing: -.06em; line-height: .86">2019</p></div>
+<div style="display: grid; gap: 1rem; padding-bottom: .75rem">
+<p class="cap" style="font-size: clamp(3rem,10vw,8rem); line-height: .9"><span data-count="" data-placeholder="">7</span> años</p>
+<p style="max-width: 28rem">Siete años diseñando estrategias que conectan datos, contenido y presupuesto con objetivos reales de negocio.</p>
+</div>
+</div>
+<div class="g g3"><div style="border-top: 1px solid rgba(238,241,242,.3); padding-top: 1.25rem; display: grid; gap: .35rem">
+<p class="cap" data-count="" data-placeholder="" style="font-size: clamp(2.6rem,6vw,4.8rem); letter-spacing: -.05em">+120</p>
+<p class="lbl" style="color: #EEF1F2">Campañas lanzadas</p></div><div style="border-top: 1px solid rgba(238,241,242,.3); padding-top: 1.25rem; display: grid; gap: .35rem">
+<p class="cap" data-count="" data-placeholder="" style="font-size: clamp(2.6rem,6vw,4.8rem); letter-spacing: -.05em">46</p>
+<p class="lbl" style="color: #EEF1F2">Clientes acompañados</p></div><div style="border-top: 1px solid rgba(238,241,242,.3); padding-top: 1.25rem; display: grid; gap: .35rem">
+<p class="cap" data-count="" data-placeholder="" style="font-size: clamp(2.6rem,6vw,4.8rem); letter-spacing: -.05em">9.800</p>
+<p class="lbl" style="color: #EEF1F2">Horas de estrategia</p></div></div>
+</section>
+<section class="pin hpin" data-pin="h" aria-label="Cómo trabajamos">
+<div class="stick">
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem">
+<div style="display: grid; gap: 1rem; min-width: 0"><p class="lbl" style="color: #EEF1F2">Proceso</p><h2 data-kin="wipe" class="cap" style="position: relative; font-size: clamp(2.2rem,7vw,6rem); "><span class="ol" style="--sc: #90AFC5; --sw: 1.5px; display: block">Cómo trabajamos</span><span data-a="" aria-hidden="true" style="position: absolute; inset: 0; color: #EEF1F2">Cómo trabajamos</span></h2></div>
+<p class="lbl" style="color: #EEF1F2">Desliza →</p>
+</div>
+<ol class="hrow"><li style="width: clamp(16.5rem,78vw,25rem); min-height: 21rem; border-radius: 26px; border: 1px solid rgba(238,241,242,.3); background: rgba(42,49,50,.18); padding: clamp(1.25rem,2.5vw,1.75rem); display: grid; grid-template-rows: auto 1fr auto auto; gap: 1.1rem">
+<div style="display: flex; justify-content: space-between; align-items: start"><span class="lbl" style="color: #EEF1F2">Paso 01</span><span aria-hidden="true" class="cap ol" style="font-size: 3.4rem; --sc: #EEF1F2; --sw: 1.2px">01</span></div>
+<div style="align-self: end"><h3 data-kin="gather" class="cap" style="font-size: clamp(2rem,3.4vw,3rem); color: #EEF1F2; "><span class="sr">Descubrir</span><span aria-hidden="true"><span class="nw"><span class="ch" data-ry="-0.05" data-rs="0.30">D</span><span class="ch" data-ry="0.29" data-rs="0.70">e</span><span class="ch" data-ry="-0.26" data-rs="0.57">s</span><span class="ch" data-ry="0.03" data-rs="0.88">c</span><span class="ch" data-ry="0.23" data-rs="0.29">u</span><span class="ch" data-ry="0.48" data-rs="0.12">b</span><span class="ch" data-ry="-0.08" data-rs="0.76">r</span><span class="ch" data-ry="-0.35" data-rs="0.49">i</span><span class="ch" data-ry="-0.46" data-rs="0.67">r</span></span></span></h3></div>
+<p>Diagnóstico, audiencias y competencia.</p>
+<div aria-hidden="true" style="display: flex; gap: 4px"><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span></div>
+</li><li style="width: clamp(16.5rem,78vw,25rem); min-height: 21rem; border-radius: 26px; border: 1px solid rgba(238,241,242,.3); background: rgba(42,49,50,.18); padding: clamp(1.25rem,2.5vw,1.75rem); display: grid; grid-template-rows: auto 1fr auto auto; gap: 1.1rem">
+<div style="display: flex; justify-content: space-between; align-items: start"><span class="lbl" style="color: #EEF1F2">Paso 02</span><span aria-hidden="true" class="cap ol" style="font-size: 3.4rem; --sc: #EEF1F2; --sw: 1.2px">02</span></div>
+<div style="align-self: end"><h3 data-kin="gather" class="cap" style="font-size: clamp(2rem,3.4vw,3rem); color: #EEF1F2; "><span class="sr">Planear</span><span aria-hidden="true"><span class="nw"><span class="ch" data-ry="0.26" data-rs="0.57">P</span><span class="ch" data-ry="0.38" data-rs="0.31">l</span><span class="ch" data-ry="0.20" data-rs="0.59">a</span><span class="ch" data-ry="0.08" data-rs="0.46">n</span><span class="ch" data-ry="0.34" data-rs="0.94">e</span><span class="ch" data-ry="-0.03" data-rs="0.66">a</span><span class="ch" data-ry="-0.44" data-rs="0.70">r</span></span></span></h3></div>
+<p>Estrategia, canales, presupuesto y KPIs.</p>
+<div aria-hidden="true" style="display: flex; gap: 4px"><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span></div>
+</li><li style="width: clamp(16.5rem,78vw,25rem); min-height: 21rem; border-radius: 26px; border: 1px solid rgba(238,241,242,.3); background: rgba(42,49,50,.18); padding: clamp(1.25rem,2.5vw,1.75rem); display: grid; grid-template-rows: auto 1fr auto auto; gap: 1.1rem">
+<div style="display: flex; justify-content: space-between; align-items: start"><span class="lbl" style="color: #EEF1F2">Paso 03</span><span aria-hidden="true" class="cap ol" style="font-size: 3.4rem; --sc: #EEF1F2; --sw: 1.2px">03</span></div>
+<div style="align-self: end"><h3 data-kin="gather" class="cap" style="font-size: clamp(2rem,3.4vw,3rem); color: #EEF1F2; "><span class="sr">Crear</span><span aria-hidden="true"><span class="nw"><span class="ch" data-ry="0.15" data-rs="0.99">C</span><span class="ch" data-ry="0.32" data-rs="0.28">r</span><span class="ch" data-ry="-0.11" data-rs="0.67">e</span><span class="ch" data-ry="-0.48" data-rs="0.46">a</span><span class="ch" data-ry="-0.33" data-rs="0.12">r</span></span></span></h3></div>
+<p>Contenidos, piezas y campañas.</p>
+<div aria-hidden="true" style="display: flex; gap: 4px"><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span></div>
+</li><li style="width: clamp(16.5rem,78vw,25rem); min-height: 21rem; border-radius: 26px; border: 1px solid rgba(238,241,242,.3); background: rgba(42,49,50,.18); padding: clamp(1.25rem,2.5vw,1.75rem); display: grid; grid-template-rows: auto 1fr auto auto; gap: 1.1rem">
+<div style="display: flex; justify-content: space-between; align-items: start"><span class="lbl" style="color: #EEF1F2">Paso 04</span><span aria-hidden="true" class="cap ol" style="font-size: 3.4rem; --sc: #EEF1F2; --sw: 1.2px">04</span></div>
+<div style="align-self: end"><h3 data-kin="gather" class="cap" style="font-size: clamp(2rem,3.4vw,3rem); color: #EEF1F2; "><span class="sr">Entregar</span><span aria-hidden="true"><span class="nw"><span class="ch" data-ry="-0.44" data-rs="0.77">E</span><span class="ch" data-ry="-0.37" data-rs="0.25">n</span><span class="ch" data-ry="-0.11" data-rs="0.87">t</span><span class="ch" data-ry="-0.42" data-rs="0.45">r</span><span class="ch" data-ry="0.05" data-rs="0.88">e</span><span class="ch" data-ry="0.32" data-rs="0.86">g</span><span class="ch" data-ry="-0.22" data-rs="0.42">a</span><span class="ch" data-ry="-0.14" data-rs="0.88">r</span></span></span></h3></div>
+<p>Lanzamiento, pruebas A/B y optimización.</p>
+<div aria-hidden="true" style="display: flex; gap: 4px"><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: rgba(238,241,242,.3)"></span></div>
+</li><li style="width: clamp(16.5rem,78vw,25rem); min-height: 21rem; border-radius: 26px; border: 1px solid rgba(238,241,242,.3); background: rgba(42,49,50,.18); padding: clamp(1.25rem,2.5vw,1.75rem); display: grid; grid-template-rows: auto 1fr auto auto; gap: 1.1rem">
+<div style="display: flex; justify-content: space-between; align-items: start"><span class="lbl" style="color: #EEF1F2">Paso 05</span><span aria-hidden="true" class="cap ol" style="font-size: 3.4rem; --sc: #EEF1F2; --sw: 1.2px">05</span></div>
+<div style="align-self: end"><h3 data-kin="gather" class="cap" style="font-size: clamp(2rem,3.4vw,3rem); color: #EEF1F2; "><span class="sr">Acompañar</span><span aria-hidden="true"><span class="nw"><span class="ch" data-ry="0.46" data-rs="0.15">A</span><span class="ch" data-ry="-0.32" data-rs="0.23">c</span><span class="ch" data-ry="-0.27" data-rs="0.48">o</span><span class="ch" data-ry="0.09" data-rs="0.26">m</span><span class="ch" data-ry="-0.50" data-rs="0.42">p</span><span class="ch" data-ry="-0.13" data-rs="0.57">a</span><span class="ch" data-ry="0.45" data-rs="0.69">ñ</span><span class="ch" data-ry="0.02" data-rs="0.62">a</span><span class="ch" data-ry="0.18" data-rs="0.05">r</span></span></span></h3></div>
+<p>Reportes mensuales y nuevos aprendizajes.</p>
+<div aria-hidden="true" style="display: flex; gap: 4px"><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span><span style="flex: 1; height: 4px; border-radius: 2px; background: #EEF1F2"></span></div>
+</li></ol>
+</div>
+</section>
+<section aria-label="Trabajos realizados" style="padding-top: clamp(5rem,12vw,9rem)">
+<div class="wrap" style="display: grid; gap: 1rem; margin-bottom: clamp(2rem,5vw,3.5rem)"><p class="lbl" style="color: #EEF1F2">Portafolio</p><h2 data-kin="fly" class="cap" style="font-size: clamp(2.6rem,10vw,9rem); color: #EEF1F2; "><span class="sr">Casos de éxito</span><span aria-hidden="true"><span data-fl="l" style="display: block">Casos de</span><span data-fl="r" class="ol" style="display: block; --sc: #B5CAD8; --sw: 1.5px">éxito</span></span></h2></div>
+<div class="wrap" style="display: grid; gap: 1.5rem"><div class="g g2 g3"><article data-flip="" data-kin="chart" style="position: relative; border-radius: 26px; background: rgba(42,49,50,.2); border: 1px solid rgba(238,241,242,.28); padding: clamp(1.25rem,2.5vw,1.75rem); display: grid; gap: 1.2rem; align-content: start">
+<div style="display: flex; justify-content: space-between; gap: 1rem"><p class="lbl">Finca Lumbre · Café</p><p class="lbl">2025</p></div>
+<h3 class="cap" style="font-size: clamp(1.6rem,2.6vw,2.3rem); text-transform: none; letter-spacing: -.04em"><button type="button" class="stretch" onClick="{{ open0 }}" data-cursor="abrir" style="background: none; border: 0; padding: 0; margin: 0; color: inherit; font: inherit; text-align: left; letter-spacing: inherit; text-transform: inherit; cursor: pointer">Tráfico orgánico</button></h3>
+<p class="cap" data-count="" data-placeholder="" style="font-size: clamp(3.2rem,7vw,5.4rem); letter-spacing: -.05em">+240%</p>
+<svg viewBox="0 0 300 120" aria-hidden="true" style="width: 100%; height: auto; overflow: visible"><line x1="0" x2="300" y1="20" y2="20" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="50" y2="50" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="80" y2="80" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="110" y2="110" stroke="rgba(238,241,242,.16)" stroke-width="1"></line>
+<polyline points="0,104 60,102 120,100 180,99 240,97 300,96" fill="none" stroke="rgba(238,241,242,.55)" stroke-width="2" stroke-dasharray="5 6"></polyline>
+<polyline data-draw="" pathLength="1" stroke-dasharray="1" points="0,100 50,92 100,88 150,70 200,52 250,30 300,10" fill="none" stroke="#90AFC5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<circle cx="300" cy="10" r="6" fill="#EEF1F2"></circle></svg>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: end; height: 8.5rem">
+<div style="display: grid; gap: .4rem; height: 100%; align-content: end"><div data-bar="" class="bar" style="height: 2.04rem; border-radius: 10px 10px 4px 4px; border: 1.5px solid rgba(238,241,242,.6)"></div><p class="lbl" style="font-size: .7rem">Antes · 1.200/mes</p></div>
+<div style="display: grid; gap: .4rem; height: 100%; align-content: end"><div data-bar="" class="bar" style="height: 6.26rem; border-radius: 10px 10px 4px 4px; background: #EEF1F2"></div><p class="lbl" style="font-size: .7rem">Después · 4.080/mes</p></div>
+</div>
+<div style="display: grid; gap: .6rem"><div aria-hidden="true" style="display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: 5px"><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span></div><p style="font-size: 1rem">38 de 48 clientes repiten compra</p></div>
+<p class="lbl" style="display: flex; align-items: center; gap: .5rem">Ver caso <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></p>
+</article><article data-flip="" data-kin="chart" style="position: relative; border-radius: 26px; background: rgba(42,49,50,.2); border: 1px solid rgba(238,241,242,.28); padding: clamp(1.25rem,2.5vw,1.75rem); display: grid; gap: 1.2rem; align-content: start">
+<div style="display: flex; justify-content: space-between; gap: 1rem"><p class="lbl">Óptica Prisma · Retail</p><p class="lbl">2024</p></div>
+<h3 class="cap" style="font-size: clamp(1.6rem,2.6vw,2.3rem); text-transform: none; letter-spacing: -.04em"><button type="button" class="stretch" onClick="{{ open1 }}" data-cursor="abrir" style="background: none; border: 0; padding: 0; margin: 0; color: inherit; font: inherit; text-align: left; letter-spacing: inherit; text-transform: inherit; cursor: pointer">Leads cualificados</button></h3>
+<p class="cap" data-count="" data-placeholder="" style="font-size: clamp(3.2rem,7vw,5.4rem); letter-spacing: -.05em">+62%</p>
+<svg viewBox="0 0 300 120" aria-hidden="true" style="width: 100%; height: auto; overflow: visible"><line x1="0" x2="300" y1="20" y2="20" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="50" y2="50" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="80" y2="80" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="110" y2="110" stroke="rgba(238,241,242,.16)" stroke-width="1"></line>
+<polyline points="0,104 60,102 120,100 180,99 240,97 300,96" fill="none" stroke="rgba(238,241,242,.55)" stroke-width="2" stroke-dasharray="5 6"></polyline>
+<polyline data-draw="" pathLength="1" stroke-dasharray="1" points="0,95 50,90 100,74 150,78 200,48 250,36 300,22" fill="none" stroke="#90AFC5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<circle cx="300" cy="22" r="6" fill="#EEF1F2"></circle></svg>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: end; height: 8.5rem">
+<div style="display: grid; gap: .4rem; height: 100%; align-content: end"><div data-bar="" class="bar" style="height: 3.26rem; border-radius: 10px 10px 4px 4px; border: 1.5px solid rgba(238,241,242,.6)"></div><p class="lbl" style="font-size: .7rem">Antes · 310/mes</p></div>
+<div style="display: grid; gap: .4rem; height: 100%; align-content: end"><div data-bar="" class="bar" style="height: 5.98rem; border-radius: 10px 10px 4px 4px; background: #EEF1F2"></div><p class="lbl" style="font-size: .7rem">Después · 502/mes</p></div>
+</div>
+<div style="display: grid; gap: .6rem"><div aria-hidden="true" style="display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: 5px"><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span></div><p style="font-size: 1rem">29 de 48 leads se convierten</p></div>
+<p class="lbl" style="display: flex; align-items: center; gap: .5rem">Ver caso <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></p>
+</article><article data-flip="" data-kin="chart" style="position: relative; border-radius: 26px; background: rgba(42,49,50,.2); border: 1px solid rgba(238,241,242,.28); padding: clamp(1.25rem,2.5vw,1.75rem); display: grid; gap: 1.2rem; align-content: start">
+<div style="display: flex; justify-content: space-between; gap: 1rem"><p class="lbl">Mercado Raíz · Delivery</p><p class="lbl">2025</p></div>
+<h3 class="cap" style="font-size: clamp(1.6rem,2.6vw,2.3rem); text-transform: none; letter-spacing: -.04em"><button type="button" class="stretch" onClick="{{ open2 }}" data-cursor="abrir" style="background: none; border: 0; padding: 0; margin: 0; color: inherit; font: inherit; text-align: left; letter-spacing: inherit; text-transform: inherit; cursor: pointer">Ventas e‑commerce</button></h3>
+<p class="cap" data-count="" data-placeholder="" style="font-size: clamp(3.2rem,7vw,5.4rem); letter-spacing: -.05em">+138%</p>
+<svg viewBox="0 0 300 120" aria-hidden="true" style="width: 100%; height: auto; overflow: visible"><line x1="0" x2="300" y1="20" y2="20" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="50" y2="50" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="80" y2="80" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="110" y2="110" stroke="rgba(238,241,242,.16)" stroke-width="1"></line>
+<polyline points="0,104 60,102 120,100 180,99 240,97 300,96" fill="none" stroke="rgba(238,241,242,.55)" stroke-width="2" stroke-dasharray="5 6"></polyline>
+<polyline data-draw="" pathLength="1" stroke-dasharray="1" points="0,98 50,96 100,80 150,62 200,58 250,34 300,16" fill="none" stroke="#90AFC5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<circle cx="300" cy="16" r="6" fill="#EEF1F2"></circle></svg>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: end; height: 8.5rem">
+<div style="display: grid; gap: .4rem; height: 100%; align-content: end"><div data-bar="" class="bar" style="height: 2.45rem; border-radius: 10px 10px 4px 4px; border: 1.5px solid rgba(238,241,242,.6)"></div><p class="lbl" style="font-size: .7rem">Antes · $18 M</p></div>
+<div style="display: grid; gap: .4rem; height: 100%; align-content: end"><div data-bar="" class="bar" style="height: 5.85rem; border-radius: 10px 10px 4px 4px; background: #EEF1F2"></div><p class="lbl" style="font-size: .7rem">Después · $43 M</p></div>
+</div>
+<div style="display: grid; gap: .6rem"><div aria-hidden="true" style="display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: 5px"><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; background: #90AFC5"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span><span style="aspect-ratio: 1; border-radius: 50%; border: 1.5px solid rgba(238,241,242,.45)"></span></div><p style="font-size: 1rem">41 de 48 pedidos llegan por pauta</p></div>
+<p class="lbl" style="display: flex; align-items: center; gap: .5rem">Ver caso <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></p>
+</article></div><p class="lbl" style="font-size: .7rem">* Cifras de ejemplo — reemplazar por resultados reales</p></div>
+</section>
+<section class="wrap" style="padding-block: clamp(5rem,12vw,9rem); display: grid; gap: clamp(2rem,5vw,3rem)">
+<p class="lbl" style="color: #EEF1F2">Siguiente paso</p>
+<h2 data-kin="gather" class="cap" style="font-size: clamp(2.2rem,7.5vw,6.5rem); color: #EEF1F2; max-width: 18ch"><span class="sr">¿Tienes un proyecto de marketing?</span><span aria-hidden="true"><span class="nw"><span class="ch" data-ry="0.40" data-rs="0.78">¿</span><span class="ch" data-ry="0.37" data-rs="0.80">T</span><span class="ch" data-ry="-0.11" data-rs="0.40">i</span><span class="ch" data-ry="-0.40" data-rs="0.63">e</span><span class="ch" data-ry="-0.44" data-rs="0.07">n</span><span class="ch" data-ry="-0.29" data-rs="0.16">e</span><span class="ch" data-ry="-0.16" data-rs="0.05">s</span></span> <span class="nw"><span class="ch" data-ry="-0.50" data-rs="0.15">u</span><span class="ch" data-ry="-0.40" data-rs="0.36">n</span></span> <span class="nw"><span class="ch" data-ry="-0.47" data-rs="0.87">p</span><span class="ch" data-ry="0.11" data-rs="0.15">r</span><span class="ch" data-ry="-0.25" data-rs="0.35">o</span><span class="ch" data-ry="-0.14" data-rs="0.12">y</span><span class="ch" data-ry="0.35" data-rs="0.99">e</span><span class="ch" data-ry="-0.03" data-rs="0.48">c</span><span class="ch" data-ry="-0.41" data-rs="0.10">t</span><span class="ch" data-ry="-0.16" data-rs="0.26">o</span></span> <span class="nw"><span class="ch" data-ry="0.33" data-rs="0.16">d</span><span class="ch" data-ry="-0.48" data-rs="0.95">e</span></span> <span class="nw"><span class="ch" data-ry="0.03" data-rs="0.15">m</span><span class="ch" data-ry="0.04" data-rs="0.03">a</span><span class="ch" data-ry="0.03" data-rs="0.98">r</span><span class="ch" data-ry="0.36" data-rs="0.70">k</span><span class="ch" data-ry="-0.24" data-rs="0.37">e</span><span class="ch" data-ry="-0.33" data-rs="0.77">t</span><span class="ch" data-ry="0.03" data-rs="0.78">i</span><span class="ch" data-ry="-0.17" data-rs="0.22">n</span><span class="ch" data-ry="0.31" data-rs="0.98">g</span><span class="ch" data-ry="0.35" data-rs="0.81">?</span></span></span></h2>
+<div style="display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center">
+<a href="#contacto" class="btn" style="background: #EEF1F2; color: #336B87">Hablemos de tu proyecto <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<p style="max-width: 24rem">Cuéntanos qué necesitas: respondemos en menos de 48 horas.</p>
+</div>
+<a href="Diseno.dc.html" data-go="#90AFC5" class="next" data-cursor="ir" style="margin-top: clamp(1rem,4vw,3rem); display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 1rem; padding: clamp(1.25rem,3.5vw,2.5rem); border-radius: 28px; background: #90AFC5; color: #2A3132; border: 1px solid rgba(238,241,242,.3)">
+<span style="display: grid; gap: .6rem; min-width: 0"><span class="lbl">Siguiente área</span><span class="cap" style="font-size: clamp(2.2rem,8vw,6.5rem); text-transform: none; letter-spacing: -.05em; line-height: .95">Diseño gráfico</span></span>
+<span class="arr" aria-hidden="true" style="width: clamp(3.2rem,7vw,5rem); aspect-ratio: 1; border-radius: 50%; background: #2A3132; color: #90AFC5; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+</section>
+</main>
+<footer id="contacto" style="background: #2A3132; color: #EEF1F2; position: relative">
+<div class="pin" data-pin="rotate"><div class="stick">
+<div class="layer" style="align-content: center; justify-items: center; gap: 1.5rem">
+<h2 class="cap" style="font-size: clamp(2.4rem,14.9vw,14rem); text-align: center"><span class="sr">Hablemos</span><span aria-hidden="true"><span class="nw " style="display: block; color: #EEF1F2"><span class="nw"><span class="ch" data-ry="0.32" data-rs="0.74">H</span><span class="ch" data-ry="-0.27" data-rs="0.52">a</span><span class="ch" data-ry="-0.14" data-rs="0.03">b</span><span class="ch" data-ry="-0.47" data-rs="0.28">l</span><span class="ch" data-ry="-0.24" data-rs="0.69">e</span><span class="ch" data-ry="0.46" data-rs="0.45">m</span><span class="ch" data-ry="0.44" data-rs="0.99">o</span><span class="ch" data-ry="0.46" data-rs="0.36">s</span></span></span></span></h2>
+<p class="lbl" style="color: #90AFC5">¿Empezamos algo juntos?</p>
+</div></div></div>
+<div class="wrap g g2" style="padding-bottom: clamp(3rem,7vw,5rem); align-items: end">
+<div style="display: grid; gap: 1.25rem; justify-items: start">
+<p class="lbl" style="color: #90AFC5">Escríbenos</p>
+<a href="mailto:hola@dogu.estudio" data-mag="" class="mag cap" style="font-size: clamp(1.6rem,6vw,4rem); text-transform: none; letter-spacing: -.03em; line-height: 1.05; overflow-wrap: anywhere">hola@dogu.estudio</a>
+<ul style="display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; margin: 0"><li><a href="#" data-mag="" class="btn mag" style="border: 1px solid rgba(238,241,242,.35); color: #EEF1F2">Instagram</a></li><li><a href="#" data-mag="" class="btn mag" style="border: 1px solid rgba(238,241,242,.35); color: #EEF1F2">Behance</a></li><li><a href="#" data-mag="" class="btn mag" style="border: 1px solid rgba(238,241,242,.35); color: #EEF1F2">LinkedIn</a></li><li><a href="#" data-mag="" class="btn mag" style="border: 1px solid rgba(238,241,242,.35); color: #EEF1F2">GitHub</a></li></ul>
+</div>
+<nav aria-label="Áreas" style="display: grid; gap: .25rem"><a href="Programacion.dc.html" data-go="#2A3132" class="cap" style="display: flex; align-items: center; gap: .75rem; min-height: 48px; text-transform: none; letter-spacing: -.03em; font-size: clamp(1.4rem,1.1rem + 1.2vw,2.2rem)"><i style="width: 12px; height: 12px; border-radius: 50%; background: #EEF1F2; flex: none; "></i>Programación</a><a href="Fotografia.dc.html" data-go="#763626" class="cap" style="display: flex; align-items: center; gap: .75rem; min-height: 48px; text-transform: none; letter-spacing: -.03em; font-size: clamp(1.4rem,1.1rem + 1.2vw,2.2rem)"><i style="width: 12px; height: 12px; border-radius: 50%; background: #C97B63; flex: none; "></i>Fotografía</a><a href="Marketing.dc.html" data-go="#336B87" class="cap" style="display: flex; align-items: center; gap: .75rem; min-height: 48px; text-transform: none; letter-spacing: -.03em; font-size: clamp(1.4rem,1.1rem + 1.2vw,2.2rem)"><i style="width: 12px; height: 12px; border-radius: 50%; background: #336B87; flex: none; box-shadow: 0 0 0 1px #90AFC5"></i>Marketing</a><a href="Diseno.dc.html" data-go="#90AFC5" class="cap" style="display: flex; align-items: center; gap: .75rem; min-height: 48px; text-transform: none; letter-spacing: -.03em; font-size: clamp(1.4rem,1.1rem + 1.2vw,2.2rem)"><i style="width: 12px; height: 12px; border-radius: 50%; background: #90AFC5; flex: none; "></i>Diseño gráfico</a></nav>
+</div>
+<div aria-hidden="true" style="overflow: hidden; border-block: 1px solid rgba(238,241,242,.16); padding-block: 1.1rem">
+<div class="tick lbl" style="font-size: clamp(1rem,.9rem + .6vw,1.5rem); font-weight: 300; letter-spacing: .14em"><span style="padding-inline: 1.2rem">Desarrollo web</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Apps móviles</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">E‑commerce</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Fotografía de producto</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Retrato</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Estrategia digital</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Pauta y performance</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Contenidos</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Identidad visual</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Packaging</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Editorial</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Desarrollo web</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Apps móviles</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">E‑commerce</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Fotografía de producto</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Retrato</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Estrategia digital</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Pauta y performance</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Contenidos</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Identidad visual</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Packaging</span><span style="color: #90AFC5">●</span><span style="padding-inline: 1.2rem">Editorial</span><span style="color: #90AFC5">●</span></div>
+</div>
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 2rem; padding-block: 1.5rem calc(1.5rem + env(safe-area-inset-bottom))">
+<p style="font-weight: 300; font-size: 1.05rem">Dōgu Estudio — herramientas para marcas que se mueven</p>
+<p class="lbl" style="color: #90AFC5">© 2026 · Pereira — Remoto</p>
+</div>
+</footer>
+<sc-if value="{{ hasOpen }}" hint-placeholder-val="{{ false }}">
+<div data-modal="" role="dialog" aria-modal="true" aria-labelledby="mtitle" style="position: fixed; inset: 0; z-index: 92; display: grid; place-items: center; padding: clamp(.75rem,3vw,2rem); overflow: auto">
+<button type="button" tabindex="-1" aria-label="Cerrar" onClick="{{ close }}" style="position: fixed; inset: 0; border: 0; background: rgba(20,24,25,.78); cursor: pointer"></button>
+<div data-modal-panel="" class="mgrid" style="position: relative; width: min(100%,68rem); max-height: calc(100svh - 1.5rem); overflow: auto; border-radius: 28px; background: #EEF1F2; color: #2A3132">
+<div style="min-height: 16rem; position: relative; overflow: hidden"><sc-if value="{{ is0 }}" hint-placeholder-val="{{ true }}"><div style="height: 100%; min-height: 18rem; background: #336B87; color: #EEF1F2; padding: clamp(1.5rem,4vw,2.5rem); display: grid; gap: 1rem; align-content: center"><p class="cap" style="font-size: clamp(3rem,8vw,6rem)">+240%</p><svg viewBox="0 0 300 120" aria-hidden="true" style="width: 100%; height: auto; overflow: visible"><line x1="0" x2="300" y1="20" y2="20" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="50" y2="50" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="80" y2="80" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="110" y2="110" stroke="rgba(238,241,242,.16)" stroke-width="1"></line>
+<polyline points="0,104 60,102 120,100 180,99 240,97 300,96" fill="none" stroke="rgba(238,241,242,.55)" stroke-width="2" stroke-dasharray="5 6"></polyline>
+<polyline data-draw="" pathLength="1" stroke-dasharray="1" points="0,100 50,92 100,88 150,70 200,52 250,30 300,10" fill="none" stroke="#90AFC5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<circle cx="300" cy="10" r="6" fill="#EEF1F2"></circle></svg></div></sc-if>
+<sc-if value="{{ is1 }}" hint-placeholder-val="{{ false }}"><div style="height: 100%; min-height: 18rem; background: #336B87; color: #EEF1F2; padding: clamp(1.5rem,4vw,2.5rem); display: grid; gap: 1rem; align-content: center"><p class="cap" style="font-size: clamp(3rem,8vw,6rem)">+62%</p><svg viewBox="0 0 300 120" aria-hidden="true" style="width: 100%; height: auto; overflow: visible"><line x1="0" x2="300" y1="20" y2="20" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="50" y2="50" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="80" y2="80" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="110" y2="110" stroke="rgba(238,241,242,.16)" stroke-width="1"></line>
+<polyline points="0,104 60,102 120,100 180,99 240,97 300,96" fill="none" stroke="rgba(238,241,242,.55)" stroke-width="2" stroke-dasharray="5 6"></polyline>
+<polyline data-draw="" pathLength="1" stroke-dasharray="1" points="0,95 50,90 100,74 150,78 200,48 250,36 300,22" fill="none" stroke="#90AFC5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<circle cx="300" cy="22" r="6" fill="#EEF1F2"></circle></svg></div></sc-if>
+<sc-if value="{{ is2 }}" hint-placeholder-val="{{ false }}"><div style="height: 100%; min-height: 18rem; background: #336B87; color: #EEF1F2; padding: clamp(1.5rem,4vw,2.5rem); display: grid; gap: 1rem; align-content: center"><p class="cap" style="font-size: clamp(3rem,8vw,6rem)">+138%</p><svg viewBox="0 0 300 120" aria-hidden="true" style="width: 100%; height: auto; overflow: visible"><line x1="0" x2="300" y1="20" y2="20" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="50" y2="50" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="80" y2="80" stroke="rgba(238,241,242,.16)" stroke-width="1"></line><line x1="0" x2="300" y1="110" y2="110" stroke="rgba(238,241,242,.16)" stroke-width="1"></line>
+<polyline points="0,104 60,102 120,100 180,99 240,97 300,96" fill="none" stroke="rgba(238,241,242,.55)" stroke-width="2" stroke-dasharray="5 6"></polyline>
+<polyline data-draw="" pathLength="1" stroke-dasharray="1" points="0,98 50,96 100,80 150,62 200,58 250,34 300,16" fill="none" stroke="#90AFC5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<circle cx="300" cy="16" r="6" fill="#EEF1F2"></circle></svg></div></sc-if></div>
+<div style="padding: clamp(1.5rem,4vw,2.75rem); display: grid; gap: 1.1rem; align-content: center">
+<p class="lbl">{{ m.kicker }}</p>
+<h2 id="mtitle" class="cap" style="font-size: clamp(2rem,5vw,3.6rem); text-transform: none; letter-spacing: -.04em; line-height: .95">{{ m.title }}</h2>
+<p style="font-size: 1.15rem">{{ m.desc }}</p>
+<dl style="display: grid; grid-template-columns: repeat(auto-fit,minmax(8.5rem,1fr)); gap: 1rem; margin: .5rem 0 0; padding-top: 1rem; border-top: 1px solid currentColor">
+<sc-for list="{{ m.meta }}" as="x" hint-placeholder-count="3"><div><dt class="lbl">{{ x.k }}</dt><dd style="margin: .2rem 0 0; font-weight: 600; font-size: 1.15rem">{{ x.v }}</dd></div></sc-for>
+</dl>
+</div>
+<button data-modal-close="" type="button" onClick="{{ close }}" aria-label="Cerrar proyecto" style="position: absolute; top: .75rem; right: .75rem; width: 48px; height: 48px; border-radius: 50%; border: 0; background: #2A3132; color: #EEF1F2; display: grid; place-items: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 5647}}'>
+class Component extends DCLogic {
+componentDidMount(){ this.dgInit(); }
+componentWillUnmount(){ var s=this._dg; if(s){ s.run=false; cancelAnimationFrame(s.raf); s.off.forEach(function(f){ f(); }); } }
+componentDidUpdate(){ this.dgFlip(); }
+dgRef(){ var self=this; return this._rr||(this._rr=function(el){ if(el) self.el=el; }); }
+dgFlip(){
+  var r=this._flip; if(!r) return; this._flip=null;
+  var root=this.el||document, p=root.querySelector('[data-modal-panel]'); if(!p) return;
+  var c=root.querySelector('[data-modal-close]'); if(c) c.focus({preventScroll:true});
+  if(!p.animate) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ p.animate([{opacity:0},{opacity:1}],{duration:200}); return; }
+  var b=p.getBoundingClientRect();
+  p.animate([{transformOrigin:'0 0',transform:'translate('+(r.left-b.left)+'px,'+(r.top-b.top)+'px) scale('+(r.width/b.width)+','+(r.height/b.height)+')',opacity:.35},{transformOrigin:'0 0',transform:'none',opacity:1}],{duration:640,easing:'cubic-bezier(.2,.8,.2,1)'});
+}
+dgInit(){
+  var self=this, W=window, root=this.el||document.body;
+  var A=function(s,el){ return Array.prototype.slice.call((el||root).querySelectorAll(s)); };
+  var mq=W.matchMedia('(prefers-reduced-motion: reduce)'), fine=W.matchMedia('(hover: hover) and (pointer: fine)');
+  var S={run:true,off:[],y:W.scrollY,ty:W.scrollY,exp:-9,last:W.scrollY,vy:0,mx:-99,my:-99,dx:-99,dy:-99,px:0,py:0,ppx:0,ppy:0,fx:0,fy:0,smooth:false};
+  this._dg=S;
+  var on=function(t,ev,f,o){ t.addEventListener(ev,f,o); S.off.push(function(){ t.removeEventListener(ev,f,o); }); };
+  var cl=function(v,a,b){ return v<a?a:(v>b?b:v); }, sg=function(t,a,b){ return cl((t-a)/(b-a),0,1); };
+  var live=function(){ return !mq.matches && W.innerHeight<1600; };
+  var K=function(){ var w=W.innerWidth; return w<640?.42:(w<1024?.7:1); };
+  var touched=new Set();
+  var tf=function(el,t,o){ touched.add(el); el.style.transform=t; if(o!==undefined) el.style.opacity=o; };
+  var cp=function(el,v){ touched.add(el); el.style.clipPath=v; };
+  var reset=function(){ touched.forEach(function(el){ el.style.transform=''; el.style.opacity=''; el.style.clipPath=''; el.style.strokeDashoffset=''; }); };
+  var fly=A('[data-fly-sec]').map(function(s){ return {s:s,p:A('[data-fly]',s)}; });
+  var pins=A('[data-pin]').map(function(s){ return {s:s,t:s.getAttribute('data-pin'),a:A('[data-a]',s),b:A('[data-b]',s),c:A('[data-c]',s),ch:A('.ch',s),row:s.querySelector('.hrow')}; });
+  var kin=A('[data-kin]').map(function(s){ return {s:s,t:s.getAttribute('data-kin'),ch:A('.ch',s),a:A('[data-a]',s),fl:A('[data-fl]',s),dr:A('[data-draw]',s),u:A('[data-u]',s),bar:A('[data-bar]',s)}; });
+  var skew=A('[data-skew]'), par=A('[data-depth]'), bgs=A('[data-bg]'), bgl=root.querySelector('[data-bgl]'), stack=A('[data-card]');
+  var dot=root.querySelector('[data-dot]'), dotL=dot&&dot.querySelector('b'), pvf=root.querySelector('[data-pv-float]');
+  function upd(){
+    var vh=W.innerHeight, vw=W.innerWidth, k=K(), sy=W.scrollY;
+    fly.forEach(function(f){ var r=f.s.getBoundingClientRect(); if(r.bottom<0) return; var p=cl(-r.top/(r.height*.8),0,1), x=300*k*p;
+      f.p.forEach(function(el){ var d=el.getAttribute('data-fly');
+        if(d==='l') tf(el,'translate3d('+(-x)+'px,0,0) skewX('+(-15*p)+'deg)',1-p);
+        else if(d==='r') tf(el,'translate3d('+x+'px,0,0) skewX('+(15*p)+'deg)',1-p);
+        else tf(el,'scale('+(1+2*p)+')',1-p); }); });
+    pins.forEach(function(P){ var r=P.s.getBoundingClientRect(); if(r.top>vh||r.bottom<0) return;
+      var p=cl(-r.top/Math.max(1,r.height-vh),0,1), t=p*3;
+      if(P.t==='split'){ var x=sg(t,0,2)*42, o=1-.85*sg(t,1.5,2.5), ci=sg(t,.8,1.8), co=sg(t,2,3);
+        P.a.forEach(function(e){ tf(e,'translate3d('+(-x)+'vw,0,0)',o); }); P.b.forEach(function(e){ tf(e,'translate3d('+x+'vw,0,0)',o); });
+        P.c.forEach(function(e){ tf(e,'scale('+(.5+.5*ci+co)+')',ci*(1-co)); }); }
+      else if(P.t==='wipe'){ var w=100-100*sg(t,0,2), e2=sg(t,2.4,3), sc='scale('+(1+.25*e2)+')';
+        P.a.forEach(function(e){ cp(e,'inset(-10% '+w+'% -10% 0)'); tf(e,sc,1-.85*e2); }); P.b.forEach(function(e){ tf(e,sc,1-.85*e2); });
+        P.c.forEach(function(e){ e.style.opacity=sg(t,.8,1.3)*(1-e2); touched.add(e); }); }
+      else if(P.t==='scale'){ var g=sg(t,0,3); P.a.forEach(function(e){ tf(e,'scale('+(1+7*g*g)+')',1-.92*g); });
+        P.c.forEach(function(e){ tf(e,'translate3d(0,'+(30-30*sg(t,.5,1.5)-20*sg(t,2,3))+'px,0)',sg(t,.5,1.5)*(1-sg(t,2,3))); }); }
+      else if(P.t==='spread'){ var n=P.ch.length, m=(n-1)/2, a=sg(t,0,2), b=sg(t,2,3);
+        P.ch.forEach(function(e,i){ var o2=i-m, ry=+e.getAttribute('data-ry')||0, rs=+e.getAttribute('data-rs')||0;
+          tf(e,'translate3d('+(o2*120*k*a)+'px,'+(ry*300*k*a)+'px,0) rotate('+(o2*25*a)+'deg) scale('+(1+rs*.5*a+1.5*b)+')',1-.4*a-.5*b); }); }
+      else if(P.t==='rotate'){ var n2=P.ch.length, T=p*(3+n2*.1);
+        P.ch.forEach(function(e,i){ var a2=sg(T,i*.15,i*.15+2), b2=sg(T,2+i*.1,3+i*.1), ea=a2<.5?2*a2*a2:1-Math.pow(-2*a2+2,2)/2;
+          tf(e,'translate3d(0,'+((-20+Math.sin(i)*40)*k*ea*(1-b2))+'px,0) rotate('+(360*ea+360*b2)+'deg) scale('+(1-.6*b2)+')',1-.75*b2); }); }
+      else if(P.t==='h'&&P.row){ if(vw<768){ P.row.style.transform=''; return; } tf(P.row,'translate3d('+(-p*Math.max(0,P.row.scrollWidth-vw))+'px,0,0)'); }
+    });
+    kin.forEach(function(Q){ var r=Q.s.getBoundingClientRect(); if(r.top>vh*1.1||r.bottom<-vh*.2) return;
+      var p=cl((vh-r.top)/(vh*.62),0,1), q=1-p;
+      if(Q.t==='wipe') Q.a.forEach(function(e){ cp(e,'inset(-10% '+(q*100)+'% -10% 0)'); });
+      else if(Q.t==='spin'){ var n=Q.ch.length; Q.ch.forEach(function(e,i){ var s0=i/n*.45, pi=sg(p,s0,s0+.55); tf(e,'translate3d(0,'+((1-pi)*.35)+'em,0) rotate('+((1-pi)*-360)+'deg)',.15+.85*pi); }); }
+      else if(Q.t==='gather'){ var m=(Q.ch.length-1)/2; Q.ch.forEach(function(e,i){ var o3=i-m; tf(e,'translate3d('+(o3*q*46*k)+'px,'+((+e.getAttribute('data-ry')||0)*q*90*k)+'px,0) rotate('+(o3*q*14)+'deg)',.2+.8*p); }); }
+      Q.fl.forEach(function(e){ var d=e.getAttribute('data-fl')==='r'?1:-1; tf(e,'translate3d('+(d*q*220*k)+'px,0,0) skewX('+(d*q*-14)+'deg)',.2+.8*p); });
+      Q.dr.forEach(function(e){ touched.add(e); e.style.strokeDashoffset=q; });
+      Q.bar.forEach(function(e){ tf(e,'scaleY('+(.04+.96*sg(p,.15,1))+')'); });
+      Q.u.forEach(function(e,i){ var pi=sg(p,i*.1,i*.1+.6), d=i%2?1:-1; tf(e,'perspective(1200px) rotateY('+(d*(1-pi)*65)+'deg) rotateX('+((1-pi)*28)+'deg) translate3d(0,'+((1-pi)*60)+'px,0)',.25+.75*pi); });
+    });
+    var vs=cl(S.vy*.35,-12,12);
+    skew.forEach(function(e){ var r=e.getBoundingClientRect(); if(r.top>vh||r.bottom<0) return; var d=+e.getAttribute('data-skew')||1, p=(vh-r.top)/(vh+r.height);
+      tf(e,'translate3d('+(d*(p-.5)*vw*.5)+'px,0,0) skewX('+(d*vs)+'deg)'); });
+    if(par.length&&sy<vh*1.6){ var mo=fine.matches?1:0; S.ppx+=(S.px-S.ppx)*.08; S.ppy+=(S.py-S.ppy)*.08;
+      par.forEach(function(e){ var d=+e.getAttribute('data-depth'); tf(e,'translate3d('+(S.ppx*d*70*mo)+'px,'+(-sy*d*(vw<768?.35:.6)+S.ppy*d*45*mo)+'px,0)'); }); }
+    if(bgl&&bgs.length){ var cur=bgs[0]; bgs.forEach(function(e){ if(e.getBoundingClientRect().top<=vh*.5) cur=e; }); var c=cur.getAttribute('data-bg'); if(bgl._c!==c){ bgl._c=c; bgl.style.backgroundColor=c; } }
+    stack.forEach(function(e,i){ var nx=stack[i+1]; if(!nx) return; var r=e.getBoundingClientRect(), n=nx.getBoundingClientRect(); tf(e,'scale('+(1-.07*cl((r.bottom-n.top)/r.height,0,1))+')'); });
+  }
+  function point(){
+    if(dot){ S.dx+=(S.mx-S.dx)*.22; S.dy+=(S.my-S.dy)*.22; dot.style.transform='translate3d('+S.dx+'px,'+S.dy+'px,0)'; }
+    if(pvf){ S.fx+=(S.mx-S.fx)*.12; S.fy+=(S.my-S.fy)*.12; pvf.style.transform='translate3d('+(S.fx+28)+'px,'+(S.fy-pvf.offsetHeight/2)+'px,0) rotate('+cl((S.mx-S.fx)*.05,-8,8)+'deg)'; }
+  }
+  function tick(){ if(!S.run) return;
+    if(S.smooth){ S.y+=(S.ty-S.y)*.11; if(Math.abs(S.ty-S.y)<.5){ S.y=S.ty; S.smooth=false; } S.exp=Math.round(S.y); W.scrollTo(0,S.y); }
+    var sy=W.scrollY; S.vy+=((sy-S.last)-S.vy)*.18; S.last=sy;
+    if(live()){ upd(); if(fine.matches) point(); }
+    S.raf=W.requestAnimationFrame(tick); }
+  function mode(){ if(live()) root.setAttribute('data-live',''); else { root.removeAttribute('data-live'); reset(); } }
+  mode(); on(mq,'change',mode); on(W,'resize',mode);
+  on(W,'mousemove',function(e){ S.mx=e.clientX; S.my=e.clientY; S.px=e.clientX/W.innerWidth*2-1; S.py=e.clientY/W.innerHeight*2-1; });
+  on(root,'mouseover',function(e){ if(!dot) return; var t=e.target.closest&&e.target.closest('a,button,[data-cursor]');
+    if(t){ dot.setAttribute('data-active',''); dotL.textContent=t.getAttribute('data-cursor')||(t.tagName==='A'?'ver':'abrir'); } else dot.removeAttribute('data-active'); });
+  var canSmooth=function(){ return fine.matches&&live()&&document.documentElement.scrollHeight>W.innerHeight+80; };
+  on(W,'wheel',function(e){ if(!canSmooth()||e.ctrlKey) return; if(e.target.closest&&e.target.closest('.hrow,[data-modal],.mm')) return;
+    e.preventDefault(); if(!S.smooth){ S.smooth=true; S.y=S.ty=W.scrollY; }
+    S.ty=cl(S.ty+e.deltaY*(e.deltaMode===1?32:1),0,document.documentElement.scrollHeight-W.innerHeight); },{passive:false});
+  on(W,'scroll',function(){ if(Math.abs(W.scrollY-S.exp)>3){ S.smooth=false; S.y=S.ty=W.scrollY; } });
+  A('[data-mag]').forEach(function(m){ on(m,'mousemove',function(e){ if(!fine.matches||!live()) return; var r=m.getBoundingClientRect(); tf(m,'translate3d('+((e.clientX-r.left-r.width/2)*.35)+'px,'+((e.clientY-r.top-r.height/2)*.35)+'px,0)'); }); on(m,'mouseleave',function(){ m.style.transform=''; }); });
+  if(pvf) A('[data-pv]').forEach(function(li){ on(li,'mouseenter',function(){ if(fine.matches) pvf.setAttribute('data-show',li.getAttribute('data-pv')); }); on(li,'mouseleave',function(){ pvf.removeAttribute('data-show'); }); });
+  var GL='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789<>/{}#$%';
+  function scr(el){ if(el._r) return; var o=el._t||(el._t=el.textContent), n=o.length, f=0; el._r=1;
+    (function step(){ f++; var rev=Math.floor(f/2.2), s=''; for(var i=0;i<n;i++){ var ch=o[i]; s+=(i<rev||ch===' ')?ch:GL[Math.floor(Math.random()*GL.length)]; } el.textContent=s;
+      if(rev<n) W.requestAnimationFrame(step); else { el.textContent=o; el._r=0; } })(); }
+  A('[data-scramble]').forEach(function(el){ var h=el.closest('[data-scramble-host]')||el; on(h,'mouseenter',function(){ if(live()) scr(el); }); on(h,'focusin',function(){ if(live()) scr(el); }); });
+  function cnt(el){ var o=el._t||(el._t=el.textContent), m=o.match(/^(\D*)([\d.,]+)(.*)$/); if(!m) return;
+    var raw=el.getAttribute('data-count')==='raw', dec=m[2].indexOf(',')>-1, v=parseFloat(m[2].replace(/\./g,'').replace(',','.')), from=raw?v-30:0, t0=performance.now();
+    (function st(now){ var p=cl((now-t0)/1700,0,1), e=1-Math.pow(1-p,4), x=from+(v-from)*e, s;
+      if(dec) s=x.toFixed(1).replace('.',','); else { s=String(Math.round(x)); if(!raw) s=s.replace(/\B(?=(\d{3})+(?!\d))/g,'.'); }
+      el.textContent=m[1]+s+m[3]; if(p<1) W.requestAnimationFrame(st); else el.textContent=o; })(t0); }
+  if('IntersectionObserver' in W){ var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(!en.isIntersecting) return; var el=en.target; io.unobserve(el); el.setAttribute('data-in','');
+      if(el.hasAttribute('data-count')&&live()) cnt(el); if(el.hasAttribute('data-scramble')&&!fine.matches&&live()) scr(el); }); },{threshold:.2});
+    A('[data-reveal],[data-count],[data-scramble]').forEach(function(el){ io.observe(el); }); S.off.push(function(){ io.disconnect(); }); }
+  on(root,'click',function(e){ var a=e.target.closest&&e.target.closest('a[data-go]'); if(!a||a._ok||mq.matches) return; var cv=root.querySelector('[data-cover]'); if(!cv) return;
+    e.preventDefault(); e.stopPropagation(); cv.style.backgroundColor=a.getAttribute('data-go'); cv.setAttribute('data-on','');
+    setTimeout(function(){ a._ok=1; a.click(); setTimeout(function(){ a._ok=0; cv.removeAttribute('data-on'); },900); },520); },true);
+  tick();
+}
+
+dgData(){ return this._P||(this._P=[{"kicker": "Finca Lumbre · Café", "title": "Tráfico orgánico +240%", "desc": "Estrategia de contenidos, SEO y pauta optimizada semana a semana con pruebas A/B. [Texto de ejemplo — editar]", "meta": [{"k": "Antes", "v": "1.200/mes"}, {"k": "Después", "v": "4.080/mes"}, {"k": "Duración", "v": "9 meses"}]}, {"kicker": "Óptica Prisma · Retail", "title": "Leads cualificados +62%", "desc": "Estrategia de contenidos, SEO y pauta optimizada semana a semana con pruebas A/B. [Texto de ejemplo — editar]", "meta": [{"k": "Antes", "v": "310/mes"}, {"k": "Después", "v": "502/mes"}, {"k": "Duración", "v": "9 meses"}]}, {"kicker": "Mercado Raíz · Delivery", "title": "Ventas e‑commerce +138%", "desc": "Estrategia de contenidos, SEO y pauta optimizada semana a semana con pruebas A/B. [Texto de ejemplo — editar]", "meta": [{"k": "Antes", "v": "$18 M"}, {"k": "Después", "v": "$43 M"}, {"k": "Duración", "v": "9 meses"}]}]); }
+renderVals(){
+  var self=this, s=this.state||{}, P=this.dgData(), o=(s.open===0||s.open)?s.open:null;
+  var v={ rootRef:this.dgRef(), menu:!!s.menu, menuStr:s.menu?'true':'false',
+    toggleMenu:function(){ self.setState({menu:!(self.state&&self.state.menu)}); },
+    hasOpen:o!==null, m:P.length?P[o!==null?o:0]:{meta:[]},
+    close:function(){ self.setState({open:null}); var r=self._ret; if(r) setTimeout(function(){ try{ r.focus(); }catch(x){} },30); } };
+  P.forEach(function(p,i){
+    v['open'+i]=function(ev){ var t=ev&&ev.currentTarget; self._ret=t; var h=t&&t.closest?t.closest('[data-flip]'):null; self._flip=(h||t)?(h||t).getBoundingClientRect():null; self.setState({open:i,pick:null}); };
+    v['is'+i]=o===i; v['pick'+i]=s.pick===i;
+    v['row'+i]=function(ev){ if(window.matchMedia('(hover: hover) and (pointer: fine)').matches) v['open'+i](ev); else self.setState({pick:(self.state&&self.state.pick)===i?null:i}); };
+  });
+  return v;
+}
+}
+</script>
+</body>
+</html>

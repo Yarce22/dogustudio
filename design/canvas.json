@@ -1,0 +1,184 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-19T03:35:00Z"
+ },
+ "title": "Dōgu Estudio — Sitio web",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 7806,
+   "title": "Home — Desktop 1440",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Main-tablet.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 768,
+   "h": 6770,
+   "title": "Home — Tablet 768"
+  },
+  "Main-movil.dc.html": {
+   "x": 2368,
+   "y": 0,
+   "w": 390,
+   "h": 7080,
+   "title": "Home — Móvil 390"
+  },
+  "Programacion.dc.html": {
+   "x": 0,
+   "y": 8326,
+   "w": 1440,
+   "h": 6621,
+   "title": "Programación — Desktop 1440",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Programacion-tablet.dc.html": {
+   "x": 1520,
+   "y": 8326,
+   "w": 768,
+   "h": 5234,
+   "title": "Programación — Tablet 768"
+  },
+  "Programacion-movil.dc.html": {
+   "x": 2368,
+   "y": 8326,
+   "w": 390,
+   "h": 5972,
+   "title": "Programación — Móvil 390"
+  },
+  "Fotografia.dc.html": {
+   "x": 0,
+   "y": 15467,
+   "w": 1440,
+   "h": 6174,
+   "title": "Fotografía — Desktop 1440",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Fotografia-tablet.dc.html": {
+   "x": 1520,
+   "y": 15467,
+   "w": 768,
+   "h": 4814,
+   "title": "Fotografía — Tablet 768"
+  },
+  "Fotografia-movil.dc.html": {
+   "x": 2368,
+   "y": 15467,
+   "w": 390,
+   "h": 4855,
+   "title": "Fotografía — Móvil 390"
+  },
+  "Marketing.dc.html": {
+   "x": 0,
+   "y": 22161,
+   "w": 1440,
+   "h": 5647,
+   "title": "Marketing — Desktop 1440",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Marketing-tablet.dc.html": {
+   "x": 1520,
+   "y": 22161,
+   "w": 768,
+   "h": 5352,
+   "title": "Marketing — Tablet 768"
+  },
+  "Marketing-movil.dc.html": {
+   "x": 2368,
+   "y": 22161,
+   "w": 390,
+   "h": 6139,
+   "title": "Marketing — Móvil 390"
+  },
+  "Diseno.dc.html": {
+   "x": 0,
+   "y": 28820,
+   "w": 1440,
+   "h": 5527,
+   "title": "Diseño gráfico — Desktop 1440",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Diseno-tablet.dc.html": {
+   "x": 1520,
+   "y": 28820,
+   "w": 768,
+   "h": 4450,
+   "title": "Diseño gráfico — Tablet 768"
+  },
+  "Diseno-movil.dc.html": {
+   "x": 2368,
+   "y": 28820,
+   "w": 390,
+   "h": 4593,
+   "title": "Diseño gráfico — Móvil 390"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Main-tablet.dc.html",
+  "Main-movil.dc.html",
+  "Programacion.dc.html",
+  "Programacion-tablet.dc.html",
+  "Programacion-movil.dc.html",
+  "Fotografia.dc.html",
+  "Fotografia-tablet.dc.html",
+  "Fotografia-movil.dc.html",
+  "Marketing.dc.html",
+  "Marketing-tablet.dc.html",
+  "Marketing-movil.dc.html",
+  "Diseno.dc.html",
+  "Diseno-tablet.dc.html",
+  "Diseno-movil.dc.html"
+ ],
+ "notes": {
+  "t0": {
+   "x": 0,
+   "y": -300,
+   "text": "Home",
+   "kind": "title1",
+   "maxW": 2758
+  },
+  "t1": {
+   "x": 0,
+   "y": 8026,
+   "text": "Programación",
+   "kind": "title1",
+   "maxW": 2758
+  },
+  "t2": {
+   "x": 0,
+   "y": 15167,
+   "text": "Fotografía",
+   "kind": "title1",
+   "maxW": 2758
+  },
+  "t3": {
+   "x": 0,
+   "y": 21861,
+   "text": "Marketing",
+   "kind": "title1",
+   "maxW": 2758
+  },
+  "t4": {
+   "x": 0,
+   "y": 28520,
+   "text": "Diseño gráfico",
+   "kind": "title1",
+   "maxW": 2758
+  }
+ },
+ "designSystems": []
+}

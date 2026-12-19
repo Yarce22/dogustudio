@@ -1,0 +1,6 @@
+.env*
+design/
+node_modules/
+dist/
+.astro/
+.atl/

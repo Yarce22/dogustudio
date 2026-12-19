@@ -1,0 +1,74 @@
+{
+  "title": "Dōgu Estudio — Programación",
+  "projects": [
+    {
+      "kicker": "Tienda en línea · Next.js · Stripe",
+      "title": "Café Altura",
+      "desc": "Tienda de café de especialidad con suscripciones, pasarela de pago local y panel de inventario. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2025"
+        },
+        {
+          "k": "Rol",
+          "v": "Diseño + desarrollo"
+        },
+        {
+          "k": "Stack",
+          "v": "Next.js · Stripe"
+        },
+        {
+          "k": "Resultado",
+          "v": "+38% conversión"
+        }
+      ]
+    },
+    {
+      "kicker": "App móvil · React Native",
+      "title": "Ruta Verde",
+      "desc": "App de rutas en bicicleta con mapas sin conexión, retos semanales y comunidad. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2024"
+        },
+        {
+          "k": "Rol",
+          "v": "App iOS y Android"
+        },
+        {
+          "k": "Stack",
+          "v": "React Native · Expo"
+        },
+        {
+          "k": "Resultado",
+          "v": "12.000 descargas"
+        }
+      ]
+    },
+    {
+      "kicker": "Reservas · Astro + Supabase",
+      "title": "Taller Nómada",
+      "desc": "Plataforma de reservas para talleres creativos con pagos, recordatorios y calendario compartido. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2025"
+        },
+        {
+          "k": "Rol",
+          "v": "Producto completo"
+        },
+        {
+          "k": "Stack",
+          "v": "Astro · Supabase"
+        },
+        {
+          "k": "Resultado",
+          "v": "−60% gestión manual"
+        }
+      ]
+    }
+  ]
+}
