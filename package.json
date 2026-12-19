@@ -1,0 +1,16 @@
+{
+  "name": "dogu-estudio",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "convert": "node scripts/convert-design.mjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/advent-pro": "^5.3.1",
+    "@fontsource/capriola": "^5.3.1",
+    "astro": "^7.5.2"
+  }
+}

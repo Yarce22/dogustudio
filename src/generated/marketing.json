@@ -1,0 +1,62 @@
+{
+  "title": "Dōgu Estudio — Marketing",
+  "projects": [
+    {
+      "kicker": "Finca Lumbre · Café",
+      "title": "Tráfico orgánico +240%",
+      "desc": "Estrategia de contenidos, SEO y pauta optimizada semana a semana con pruebas A/B. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Antes",
+          "v": "1.200/mes"
+        },
+        {
+          "k": "Después",
+          "v": "4.080/mes"
+        },
+        {
+          "k": "Duración",
+          "v": "9 meses"
+        }
+      ]
+    },
+    {
+      "kicker": "Óptica Prisma · Retail",
+      "title": "Leads cualificados +62%",
+      "desc": "Estrategia de contenidos, SEO y pauta optimizada semana a semana con pruebas A/B. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Antes",
+          "v": "310/mes"
+        },
+        {
+          "k": "Después",
+          "v": "502/mes"
+        },
+        {
+          "k": "Duración",
+          "v": "9 meses"
+        }
+      ]
+    },
+    {
+      "kicker": "Mercado Raíz · Delivery",
+      "title": "Ventas e‑commerce +138%",
+      "desc": "Estrategia de contenidos, SEO y pauta optimizada semana a semana con pruebas A/B. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Antes",
+          "v": "$18 M"
+        },
+        {
+          "k": "Después",
+          "v": "$43 M"
+        },
+        {
+          "k": "Duración",
+          "v": "9 meses"
+        }
+      ]
+    }
+  ]
+}

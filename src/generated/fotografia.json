@@ -1,0 +1,100 @@
+{
+  "title": "Dōgu Estudio — Fotografía",
+  "projects": [
+    {
+      "kicker": "Serie 01 · Paisaje · Eje Cafetero",
+      "title": "Hora dorada",
+      "desc": "Serie fotográfica con dirección de arte, luz natural y edición cálida. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2025"
+        },
+        {
+          "k": "Fotos",
+          "v": "14"
+        },
+        {
+          "k": "Formato",
+          "v": "Digital + 35 mm"
+        }
+      ]
+    },
+    {
+      "kicker": "Serie 02 · Producto · Finca Lumbre",
+      "title": "Café de origen",
+      "desc": "Serie fotográfica con dirección de arte, luz natural y edición cálida. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2025"
+        },
+        {
+          "k": "Fotos",
+          "v": "22"
+        },
+        {
+          "k": "Formato",
+          "v": "Digital + 35 mm"
+        }
+      ]
+    },
+    {
+      "kicker": "Serie 03 · Retrato · Artesanos",
+      "title": "Oficio",
+      "desc": "Serie fotográfica con dirección de arte, luz natural y edición cálida. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2024"
+        },
+        {
+          "k": "Fotos",
+          "v": "18"
+        },
+        {
+          "k": "Formato",
+          "v": "Digital + 35 mm"
+        }
+      ]
+    },
+    {
+      "kicker": "Serie 04 · Arquitectura · Espacios",
+      "title": "Ciudad lenta",
+      "desc": "Serie fotográfica con dirección de arte, luz natural y edición cálida. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2024"
+        },
+        {
+          "k": "Fotos",
+          "v": "16"
+        },
+        {
+          "k": "Formato",
+          "v": "Digital + 35 mm"
+        }
+      ]
+    },
+    {
+      "kicker": "Serie 05 · Editorial · Campaña",
+      "title": "Bruma",
+      "desc": "Serie fotográfica con dirección de arte, luz natural y edición cálida. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2023"
+        },
+        {
+          "k": "Fotos",
+          "v": "11"
+        },
+        {
+          "k": "Formato",
+          "v": "Digital + 35 mm"
+        }
+      ]
+    }
+  ]
+}

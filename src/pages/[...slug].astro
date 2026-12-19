@@ -1,0 +1,56 @@
+---
+import '../styles/fonts.css';
+import '../generated/site.css';
+import capriolaLatin from '@fontsource/capriola/files/capriola-latin-400-normal.woff2?url';
+import capriolaExt from '@fontsource/capriola/files/capriola-latin-ext-400-normal.woff2?url';
+import adventLatin from '@fontsource-variable/advent-pro/files/advent-pro-latin-wght-normal.woff2?url';
+
+const PAGES = {
+  index: { bg: '#EEF1F2', description: 'Dōgu Estudio reúne las herramientas para construir tu marca: programación, fotografía, marketing y diseño gráfico.' },
+  programacion: { bg: '#2A3132', description: 'Webs, apps y tiendas en línea rápidas, accesibles y hechas para crecer contigo. Programación en Dōgu Estudio.' },
+  fotografia: { bg: '#763626', description: 'Retrato, producto y espacios con la luz de la hora dorada. Fotografía en Dōgu Estudio.' },
+  marketing: { bg: '#336B87', description: 'Estrategia que se mide en resultados: contenidos, SEO y pauta. Marketing en Dōgu Estudio.' },
+  diseno: { bg: '#90AFC5', description: 'Identidad, sistemas visuales, packaging y editorial. Diseño gráfico en Dōgu Estudio.' },
+};
+
+export function getStaticPaths() {
+  return ['index', 'programacion', 'fotografia', 'marketing', 'diseno'].map((p) => ({
+    params: { slug: p === 'index' ? undefined : p },
+    props: { page: p },
+  }));
+}
+
+const { page } = Astro.props;
+const bodies = import.meta.glob('../generated/*.html', { query: '?raw', import: 'default', eager: true });
+const metas = import.meta.glob('../generated/*.json', { import: 'default', eager: true });
+const html = bodies[`../generated/${page}.html`];
+const { title, projects } = metas[`../generated/${page}.json`];
+const { bg, description } = PAGES[page];
+---
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content={description}>
+<meta name="theme-color" content={bg}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href={capriolaLatin} as="font" type="font/woff2" crossorigin>
+<link rel="preload" href={capriolaExt} as="font" type="font/woff2" crossorigin>
+<link rel="preload" href={adventLatin} as="font" type="font/woff2" crossorigin>
+<style is:global define:vars={{ bg }}>
+body { background: var(--bg); }
+[hidden] { display: none !important; }
+[data-if] { display: contents; }
+</style>
+</head>
+<body>
+<Fragment set:html={html} />
+<script type="application/json" id="dg-projects" set:html={JSON.stringify(projects)}></script>
+<script src="../scripts/site.js"></script>
+</body>
+</html>

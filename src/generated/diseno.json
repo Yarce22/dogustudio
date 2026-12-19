@@ -1,0 +1,100 @@
+{
+  "title": "Dōgu Estudio — Diseño gráfico",
+  "projects": [
+    {
+      "kicker": "Identidad · 2025",
+      "title": "Nébula Café",
+      "desc": "Sistema de identidad con logotipo, paleta, tipografía y aplicaciones en piezas impresas y digitales. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2025"
+        },
+        {
+          "k": "Disciplina",
+          "v": "Identidad"
+        },
+        {
+          "k": "Entregables",
+          "v": "Manual + piezas"
+        }
+      ]
+    },
+    {
+      "kicker": "Sistema visual · 2025",
+      "title": "Festival Marea",
+      "desc": "Sistema de identidad con logotipo, paleta, tipografía y aplicaciones en piezas impresas y digitales. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2025"
+        },
+        {
+          "k": "Disciplina",
+          "v": "Sistema visual"
+        },
+        {
+          "k": "Entregables",
+          "v": "Manual + piezas"
+        }
+      ]
+    },
+    {
+      "kicker": "Packaging · 2024",
+      "title": "Kiwa Cosmética",
+      "desc": "Sistema de identidad con logotipo, paleta, tipografía y aplicaciones en piezas impresas y digitales. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2024"
+        },
+        {
+          "k": "Disciplina",
+          "v": "Packaging"
+        },
+        {
+          "k": "Entregables",
+          "v": "Manual + piezas"
+        }
+      ]
+    },
+    {
+      "kicker": "Editorial · 2024",
+      "title": "Revista Páramo",
+      "desc": "Sistema de identidad con logotipo, paleta, tipografía y aplicaciones en piezas impresas y digitales. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2024"
+        },
+        {
+          "k": "Disciplina",
+          "v": "Editorial"
+        },
+        {
+          "k": "Entregables",
+          "v": "Manual + piezas"
+        }
+      ]
+    },
+    {
+      "kicker": "Señalética · 2023",
+      "title": "Colectivo Tierra",
+      "desc": "Sistema de identidad con logotipo, paleta, tipografía y aplicaciones en piezas impresas y digitales. [Texto de ejemplo — editar]",
+      "meta": [
+        {
+          "k": "Año",
+          "v": "2023"
+        },
+        {
+          "k": "Disciplina",
+          "v": "Señalética"
+        },
+        {
+          "k": "Entregables",
+          "v": "Manual + piezas"
+        }
+      ]
+    }
+  ]
+}
